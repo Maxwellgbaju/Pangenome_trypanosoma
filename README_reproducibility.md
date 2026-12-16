@@ -12,3 +12,5 @@ MANIFEST.tsv lists every file with its size and SHA-256 checksum.
 
 Code repository: https://github.com/Maxwellgbaju/Pangenome_trypanosoma.git
 Archive DOI: https://doi.org/10.5281/zenodo.25107106
+
+Round-2 additions (CSBJ-D-26-01265): Reanalysis_PNTD/r2_analyses/ holds power_unit_level.py (unit-level power, seed 20261216) and divergence_sim.py (substitution-divergence simulation, seed 20261216) with their result tables. Software used: 2.21-r1071; samtools 1.11.
